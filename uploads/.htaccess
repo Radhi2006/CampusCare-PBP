@@ -1,0 +1,3 @@
+# Cegah eksekusi script di folder upload (jika memakai Apache)
+php_flag engine off
+Options -Indexes
